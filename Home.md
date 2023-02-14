@@ -3,7 +3,7 @@
 
 ---
 
-# 🔏 Code & GitHub Convention
+# 🔏 Convention
 ## <img src="https://user-images.githubusercontent.com/83333217/218765079-078c6226-9ea8-484a-b264-21785ff6770f.png" width="22" align="baseline" /> GitHub Convention
 ### 🌿 Branch Naming
  **git-flow 간략히 사용**
