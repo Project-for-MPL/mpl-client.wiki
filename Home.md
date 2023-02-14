@@ -6,7 +6,7 @@
 # 🔏 Code & GitHub Convention
 
 ## 💬 Code Convention
-- CamelCase
+- `**CamelCase**`
 - 모든 네이밍은 사전에 공유없이 줄이지 않기..!
 - Builder
 - API 형식 : `@RequestMapping`으로 중복 URI 작성 후, `@Post,Get,Put,DeleteMapping`으로 개별 메서드 설정
